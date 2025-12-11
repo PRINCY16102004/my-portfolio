@@ -1,0 +1,88 @@
+.about-section {
+  width: 100%;
+  padding: 80px 0;
+  background: #0a0f24; /* dark background */
+ 
+  color: white;
+}
+
+.about-title {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 60px;
+  font-weight: 700;
+}
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img {
+  width: 500px;
+  
+  animation: float 3s ease-in-out infinite;
+}
+
+
+
+.about-right {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Cards */
+.about-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+
+
+.about-card:hover {
+ 
+  background-color: #4fa3ff;
+  
+}
+
+/* Icon Styling */
+.about-icon {
+  font-size: 40px;
+  color: #4fa3ff;
+}
+
+.about-card h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.about-card p {
+  margin: 5px 0 0;
+  opacity: 0.8;
+}
+.about-left .about-img {
+  width: 350px;     
+  height: auto;
+}
+
+.about-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

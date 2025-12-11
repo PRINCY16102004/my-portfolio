@@ -1,0 +1,31 @@
+.details{
+   width: 100%;
+  padding: 80px 0;
+  background: #0a0f24; /* dark background */
+ color: white;
+ height:750px;
+}
+.para1{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.para2{
+    justify-content: center;
+    align-items: center;
+   
+}
+.input-box {
+  width: 450px;  
+  height: 40px;
+  margin-bottom: 12px;
+  
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;     
+  text-align: center;
+  gap: 15px; 
+}
